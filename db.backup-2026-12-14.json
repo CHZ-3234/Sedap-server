@@ -1,0 +1,463 @@
+{
+  "branches": [
+    {
+      "id": 1,
+      "name": "Sedap Chilonzor",
+      "code": "CHL",
+      "address": "Toshkent, Chilonzor tumani, Bunyodkor ko'chasi 12",
+      "phone": "+998 71 200 10 01",
+      "status": "active",
+      "createdAt": "2026-01-10T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Sedap Yunusobod",
+      "code": "YUN",
+      "address": "Toshkent, Yunusobod tumani, Amir Temur shoh ko'chasi 108",
+      "phone": "+998 71 200 10 02",
+      "status": "active",
+      "createdAt": "2026-03-01T09:00:00.000Z"
+    }
+  ],
+  "workers": [
+    {
+      "id": 1,
+      "fullName": "Aziz Karimov",
+      "email": "owner@sedap.uz",
+      "password": "owner123",
+      "phone": "+998 90 000 00 01",
+      "role": "owner",
+      "branchId": null,
+      "status": "active",
+      "createdAt": "2026-01-10T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "fullName": "Dilnoza Rahimova",
+      "email": "cashier1@sedap.uz",
+      "password": "cashier123",
+      "phone": "+998 90 111 22 33",
+      "role": "cashier",
+      "branchId": 1,
+      "status": "active",
+      "createdAt": "2026-02-01T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "fullName": "Jasur Toshmatov",
+      "email": "cashier2@sedap.uz",
+      "password": "cashier123",
+      "phone": "+998 90 222 33 44",
+      "role": "cashier",
+      "branchId": 2,
+      "status": "active",
+      "createdAt": "2026-03-05T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "fullName": "Malika Yusupova",
+      "email": "cashier3@sedap.uz",
+      "password": "cashier123",
+      "phone": "+998 90 333 44 55",
+      "role": "cashier",
+      "branchId": 1,
+      "status": "inactive",
+      "createdAt": "2026-04-12T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "fullName": "Bobur Aliyev",
+      "email": "cooker1@sedap.uz",
+      "password": "cooker123",
+      "phone": "+998 90 444 55 66",
+      "role": "cooker",
+      "branchId": 1,
+      "status": "active",
+      "createdAt": "2026-02-01T09:00:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "national",
+      "name": "Milliy taomlar",
+      "emoji": "🍛"
+    },
+    {
+      "id": "fastfood",
+      "name": "Fast food",
+      "emoji": "🍔"
+    },
+    {
+      "id": "drinks",
+      "name": "Ichimliklar",
+      "emoji": "🥤"
+    },
+    {
+      "id": "desserts",
+      "name": "Shirinliklar",
+      "emoji": "🍰"
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "name": "Osh",
+      "category": "national",
+      "price": 35000,
+      "emoji": "🍛",
+      "available": true
+    },
+    {
+      "id": 102,
+      "name": "Lag'mon",
+      "category": "national",
+      "price": 32000,
+      "emoji": "🍜",
+      "available": true
+    },
+    {
+      "id": 103,
+      "name": "Manti",
+      "category": "national",
+      "price": 30000,
+      "emoji": "🥟",
+      "available": true
+    },
+    {
+      "id": 104,
+      "name": "Shashlik",
+      "category": "national",
+      "price": 25000,
+      "emoji": "🍢",
+      "available": true
+    },
+    {
+      "id": 105,
+      "name": "Somsa",
+      "category": "national",
+      "price": 12000,
+      "emoji": "🫓",
+      "available": true
+    },
+    {
+      "id": 201,
+      "name": "Burger",
+      "category": "fastfood",
+      "price": 28000,
+      "emoji": "🍔",
+      "available": true
+    },
+    {
+      "id": 202,
+      "name": "Lavash",
+      "category": "fastfood",
+      "price": 26000,
+      "emoji": "🌯",
+      "available": true
+    },
+    {
+      "id": 203,
+      "name": "Fri kartoshka",
+      "category": "fastfood",
+      "price": 15000,
+      "emoji": "🍟",
+      "available": true
+    },
+    {
+      "id": 301,
+      "name": "Coca-Cola 0.5L",
+      "category": "drinks",
+      "price": 8000,
+      "emoji": "🥤",
+      "available": true
+    },
+    {
+      "id": 302,
+      "name": "Ko'k choy",
+      "category": "drinks",
+      "price": 5000,
+      "emoji": "🍵",
+      "available": true
+    },
+    {
+      "id": 303,
+      "name": "Limon choy",
+      "category": "drinks",
+      "price": 7000,
+      "emoji": "🍋",
+      "available": true
+    },
+    {
+      "id": 401,
+      "name": "Cheesecake",
+      "category": "desserts",
+      "price": 22000,
+      "emoji": "🍰",
+      "available": true
+    },
+    {
+      "id": 402,
+      "name": "Tiramisu",
+      "category": "desserts",
+      "price": 25000,
+      "emoji": "🍮",
+      "available": true
+    },
+    {
+      "id": 403,
+      "name": "Muzqaymoq",
+      "category": "desserts",
+      "price": 14000,
+      "emoji": "🍨",
+      "available": true
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customerName": "Sardor",
+      "type": "dine-in",
+      "table": 4,
+      "note": "",
+      "items": [
+        {
+          "productId": 101,
+          "name": "Osh",
+          "qty": 2,
+          "price": 35000,
+          "emoji": "🍛"
+        },
+        {
+          "productId": 302,
+          "name": "Ko'k choy",
+          "qty": 2,
+          "price": 5000,
+          "emoji": "🍵"
+        }
+      ],
+      "totalAmount": 80000,
+      "status": "completed",
+      "branchId": 1,
+      "cashierId": 2,
+      "orderedAt": "2026-12-09T05:42:00.000Z",
+      "updatedAt": "2026-12-09T05:42:00.000Z"
+    },
+    {
+      "id": 2,
+      "customerName": "Mijoz",
+      "type": "takeaway",
+      "table": null,
+      "note": "",
+      "items": [
+        {
+          "productId": 201,
+          "name": "Burger",
+          "qty": 1,
+          "price": 28000,
+          "emoji": "🍔"
+        }
+      ],
+      "totalAmount": 28000,
+      "status": "cancelled",
+      "branchId": 1,
+      "cashierId": 2,
+      "orderedAt": "2026-12-09T06:42:00.000Z",
+      "updatedAt": "2026-12-09T06:42:00.000Z"
+    },
+    {
+      "id": 3,
+      "customerName": "Nodira",
+      "type": "takeaway",
+      "table": null,
+      "note": "",
+      "items": [
+        {
+          "productId": 202,
+          "name": "Lavash",
+          "qty": 2,
+          "price": 26000,
+          "emoji": "🌯"
+        },
+        {
+          "productId": 301,
+          "name": "Coca-Cola 0.5L",
+          "qty": 2,
+          "price": 8000,
+          "emoji": "🥤"
+        }
+      ],
+      "totalAmount": 68000,
+      "status": "completed",
+      "branchId": 1,
+      "cashierId": 2,
+      "orderedAt": "2026-12-09T07:42:00.000Z",
+      "updatedAt": "2026-12-09T07:42:00.000Z"
+    },
+    {
+      "id": 4,
+      "customerName": "Mijoz",
+      "type": "dine-in",
+      "table": 7,
+      "note": "",
+      "items": [
+        {
+          "productId": 104,
+          "name": "Shashlik",
+          "qty": 4,
+          "price": 25000,
+          "emoji": "🍢"
+        },
+        {
+          "productId": 105,
+          "name": "Somsa",
+          "qty": 2,
+          "price": 12000,
+          "emoji": "🫓"
+        },
+        {
+          "productId": 302,
+          "name": "Ko'k choy",
+          "qty": 1,
+          "price": 5000,
+          "emoji": "🍵"
+        }
+      ],
+      "totalAmount": 129000,
+      "status": "ready",
+      "branchId": 1,
+      "cashierId": 2,
+      "orderedAt": "2026-12-09T10:02:00.000Z",
+      "updatedAt": "2026-12-09T10:02:00.000Z"
+    },
+    {
+      "id": 5,
+      "customerName": "Akmal",
+      "type": "takeaway",
+      "table": null,
+      "note": "",
+      "items": [
+        {
+          "productId": 102,
+          "name": "Lag'mon",
+          "qty": 1,
+          "price": 32000,
+          "emoji": "🍜"
+        },
+        {
+          "productId": 303,
+          "name": "Limon choy",
+          "qty": 1,
+          "price": 7000,
+          "emoji": "🍋"
+        }
+      ],
+      "totalAmount": 39000,
+      "status": "preparing",
+      "branchId": 1,
+      "cashierId": 2,
+      "orderedAt": "2026-12-09T10:22:00.000Z",
+      "updatedAt": "2026-12-09T10:22:00.000Z"
+    },
+    {
+      "id": 6,
+      "customerName": "Mijoz",
+      "type": "dine-in",
+      "table": 2,
+      "note": "",
+      "items": [
+        {
+          "productId": 103,
+          "name": "Manti",
+          "qty": 2,
+          "price": 30000,
+          "emoji": "🥟"
+        },
+        {
+          "productId": 401,
+          "name": "Cheesecake",
+          "qty": 1,
+          "price": 22000,
+          "emoji": "🍰"
+        }
+      ],
+      "totalAmount": 82000,
+      "status": "pending",
+      "branchId": 1,
+      "cashierId": 2,
+      "orderedAt": "2026-12-09T10:37:00.000Z",
+      "updatedAt": "2026-12-09T10:37:00.000Z"
+    },
+    {
+      "id": 7,
+      "customerName": "Kamola",
+      "type": "takeaway",
+      "table": null,
+      "note": "",
+      "items": [
+        {
+          "productId": 203,
+          "name": "Fri kartoshka",
+          "qty": 2,
+          "price": 15000,
+          "emoji": "🍟"
+        },
+        {
+          "productId": 301,
+          "name": "Coca-Cola 0.5L",
+          "qty": 1,
+          "price": 8000,
+          "emoji": "🥤"
+        }
+      ],
+      "totalAmount": 38000,
+      "status": "pending",
+      "branchId": 2,
+      "cashierId": 3,
+      "orderedAt": "2026-12-09T10:32:00.000Z",
+      "updatedAt": "2026-12-09T10:32:00.000Z"
+    },
+    {
+      "id": 8,
+      "customerName": "Mijoz",
+      "type": "takeaway",
+      "table": null,
+      "note": "",
+      "items": [
+        {
+          "productId": 101,
+          "name": "Osh",
+          "qty": 1,
+          "price": 35000,
+          "emoji": "🍛"
+        }
+      ],
+      "totalAmount": 35000,
+      "status": "completed",
+      "branchId": 1,
+      "cashierId": 2,
+      "orderedAt": "2026-12-08T09:42:00.000Z",
+      "updatedAt": "2026-12-08T09:42:00.000Z"
+    },
+    {
+      "customerName": "Mijoz",
+      "type": "takeaway",
+      "table": null,
+      "note": "",
+      "items": [
+        {
+          "name": "Lag'mon",
+          "qty": 5,
+          "price": 32000,
+          "emoji": "🍜"
+        }
+      ],
+      "totalAmount": 160000,
+      "status": "pending",
+      "branchId": 1,
+      "cashierId": 2,
+      "orderedAt": "2026-12-09T10:52:17.967Z",
+      "updatedAt": "2026-12-09T10:52:17.967Z",
+      "id": 9
+    }
+  ]
+}
