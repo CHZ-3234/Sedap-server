@@ -46,6 +46,10 @@ const SETTINGS = {
   penaltyPercent: 1,
   shiftStartTime: '09:00',
   lateGraceMin: 15,
+  fixedSharePercent: 50,
+  cookDailyNorm: 1,
+  cashierDailyNorm: 1,
+  branchDailyNorm: 2,
 }
 
 const EXTRA_ROLES = [

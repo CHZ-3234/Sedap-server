@@ -91,9 +91,12 @@ yoki `"daily"` (yakshanbadan tashqari har kuni). `workers.salary` — oylik (so'
 Yuz orqali kirganda `POST /attendance` (bir kunga bitta yozuv), chiqishda `PATCH /attendance/:id` `{ leftAt }`.
 
 **Sozlamalar `GET /settings`:** `baseDeadlineMin` 15, `extraPerOrderMin` 2, `penaltyPercent` 1 (oylikdan, har kechikkan buyurtmaga),
-`shiftStartTime` "09:00", `lateGraceMin` 15 (shundan keyin "kech keldi").
+`shiftStartTime` "09:00", `lateGraceMin` 15 (shundan keyin "kech keldi"),
+`fixedSharePercent` 50 (oylikning doimiy qismi), `cookDailyNorm` 1, `cashierDailyNorm` 1, `branchDailyNorm` 2 (buyurtma/kun normalari).
 
-**Oylik:** `oylik / rejalashtirilgan kunlar * ishlangan kunlar - jarima + bonus - avans`; jarima = kechikkan buyurtmalar soni
+**Oylik:** `oylik * davomat * (doimiy qism + (1 - doimiy qism) * natija) - jarima + bonus - avans`; davomat = ishlangan kunlar / rejadagi kunlar;
+natija = bajarilgan ish / norma (ko'pi bilan 1). Ish: oshpaz — tayyorlagan buyurtmalari (norma = ishlagan kun * `cookDailyNorm`), kassir — qabul qilganlari
+(`cashierDailyNorm`), qolganlar — filial buyurtmalari (norma = rejadagi kun * `branchDailyNorm`). Jarima = kechikkan buyurtmalar soni
 * `penaltyPercent`% * oylik (faqat oshpazlarda, ishlab topilgandan oshmaydi). `payrolls`: `{ workerId, month: "YYYY-MM", bonus, advance, paid, paidAt }`.
 
 ## Demo tarix
