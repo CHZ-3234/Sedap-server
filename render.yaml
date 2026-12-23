@@ -1,0 +1,13 @@
+# Render Blueprint: json-server API. Data lives in db.json and resets to the committed
+# version on every restart/deploy (free plan has no persistent disk).
+services:
+  - type: web
+    name: sedap-server
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm run start:render
+    healthCheckPath: /branches
+    envVars:
+      - key: NODE_VERSION
+        value: 22

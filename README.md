@@ -120,3 +120,10 @@ Qayta ishga tushirsa eski demo buyurtmalar almashtiriladi, `id < 1000` dagilar t
 - json-server'da `DELETE` dan keyin hamma `...Id` maydonlar tekshiriladi; `branchId: null` kabi bo'sh qiymat bo'lsa
   500 xato beradi. Owner yozuvida `branchId` maydoni yo'q — shu sababdan.
 - Parollar `db.json`da ochiq turadi va `/workers` ularni qaytaradi — bu faqat o'quv demosi. Real loyihada auth backend orqali (hash + JWT) bo'ladi.
+
+## Render'da
+
+`render.yaml` Blueprint: Render'da **New -> Blueprint** tanlab shu reponi ulang. Bepul tarif, `npm run start:render`
+(`PORT` ni Render beradi). Ma'lumot `db.json` da turadi va server qayta ishga tushganda (uxlab uyg'onganda yoki yangi
+deploydan keyin) repodagi holatga qaytadi. Yuz vektorlari repoda yo'q: yuz bilan ish boshlash uchun Owner'da
+yuzni qayta ro'yxatga oling. Server autentifikatsiyasiz ochiq API: faqat demo ma'lumot qo'ying.
